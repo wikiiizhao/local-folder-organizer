@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+_整理记录/
+_整理待删除_*/
+*.tmp
+*.log
