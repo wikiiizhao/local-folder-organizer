@@ -1,0 +1,4 @@
+interface:
+  display_name: "本地文件夹整理 Agent"
+  short_description: "扫描本地文件夹并在确认后安全整理归档"
+  default_prompt: "使用 $local-folder-organizer-agent 扫描一个本地文件夹，先给出安全整理方案，等我确认后再执行。"
