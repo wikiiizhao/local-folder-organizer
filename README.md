@@ -1,6 +1,6 @@
 # 本地文件夹整理 Agent
 
-一个轻量级 Codex Skill，用于安全整理用户指定的本地文件夹。
+一个轻量级 Agent Skill，用于帮助支持 Skill 机制的 AI Agent 安全整理用户指定的本地文件夹。
 
 它的核心原则是：先扫描、先出方案、用户确认后再执行；涉及删除或待删除归档时必须二次确认。
 
@@ -42,13 +42,13 @@ local-folder-organizer-agent/
 
 ## 使用方式
 
-把本仓库放到 Codex skills 目录下，例如：
+把本仓库放到你的 Agent 运行环境可识别的 skills 目录下。不同 Agent 的安装位置可能不同；以 Codex 为例：
 
 ```bash
 ~/.codex/skills/local-folder-organizer-agent
 ```
 
-之后可以在 Codex 中这样调用：
+之后可以在支持 Skill 调用的 Agent 中这样使用：
 
 ```text
 使用 $local-folder-organizer-agent 整理我的下载文件夹里的散落图片，先给我方案，等我确认后再执行。
